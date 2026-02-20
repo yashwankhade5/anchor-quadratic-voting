@@ -1,0 +1,37 @@
+[2026-02-20--03-46-25 INFO actix_server::builder] starting 5 workers
+[2026-02-20--03-46-25 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-20--03-46-25 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-20--03-46-25 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-20--03-46-26 INFO actix_web::middleware::logger] 127.0.0.1 "GET /config HTTP/1.1" 200 165 "http://127.0.0.1:18488/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" 0.000540
+[2026-02-20--03-46-27 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39858.
+[2026-02-20--03-46-28 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39866.
+[2026-02-20--03-46-28 INFO actix_web::middleware::logger] 127.0.0.1 "GET /config HTTP/1.1" 200 165 "http://127.0.0.1:18488/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" 0.000207
+[2026-02-20--03-46-28 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-02-20--03-46-28 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-02-20--03-46-28 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: E92jDavGwEngUDbVYTE2xRXSL3ww1SBkpwjfPv3WgcGV
+[2026-02-20--03-46-28 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [201, 229, 76, 104, 44, 247, 234, 193, 191, 168, 62, 40, 173, 234, 141, 50, 112, 130, 48, 208, 112, 180, 133, 26, 139, 170, 131, 63, 159, 50, 115, 46, 195, 54, 135, 189, 108, 193, 23, 158, 77, 69, 92, 5, 17, 149, 110, 114, 91, 192, 40, 96, 88, 143, 87, 165, 186, 65, 143, 169, 104, 75, 141, 214]
+[2026-02-20--03-46-29 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-02-20--03-46-29 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey Dkbe9o6eifNAMxwY5v9ejdRASXJVbwdYNLgSuASyJ6Ta
+[2026-02-20--03-46-29 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-02-20--03-46-35 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-02-20--03-46-36 INFO txtx::svm::deploy_program] Program Created - Program BtnsX8uR1ENZwa6ttztRzWecuVD2nCneSZeYypuBvbCd has been deployed
+[2026-02-20--03-46-37 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2026-02-20--03-46-43 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:49132.
+[2026-02-20--03-47-13 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:40538.
+[2026-02-20--03-47-16 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:46142.
+[2026-02-20--03-47-17 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:46156.
+[2026-02-20--03-47-36 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43742.
+[2026-02-20--03-47-39 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43750.
+[2026-02-20--03-47-41 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43752.
+[2026-02-20--03-48-01 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:57050.
+[2026-02-20--03-48-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43792.
+[2026-02-20--03-48-05 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43806.
+[2026-02-20--03-48-16 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53648.
+[2026-02-20--03-48-20 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53652.
+[2026-02-20--03-48-21 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:53662.
+[2026-02-20--03-48-27 INFO actix_server::worker] shutting down idle worker
+[2026-02-20--03-48-27 INFO actix_server::worker] shutting down idle worker
+[2026-02-20--03-48-27 INFO actix_server::accept] accept thread stopped
+[2026-02-20--03-48-27 INFO actix_server::worker] shutting down idle worker
+[2026-02-20--03-48-27 INFO actix_server::worker] shutting down idle worker
+[2026-02-20--03-48-27 INFO actix_server::worker] shutting down idle worker
